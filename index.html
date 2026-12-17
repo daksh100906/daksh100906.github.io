@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Daksh Khut · IoT & Software Developer</title>
+  <meta name="description" content="Daksh Khut is an engineering student who builds IoT systems with Arduino and ESP32, and software with Java Spring Boot and React." />
+  <meta name="theme-color" content="#FAF8F8" />
+  <meta property="og:title" content="Daksh Khut · IoT & Software Developer" />
+  <meta property="og:description" content="Sensors, microcontrollers and software that quietly remove barriers." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>" />
+
+  <!-- set theme before page paints, so there is no flash -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <a href="#start" class="logo">Daksh Khut</a>
+    <nav>
+      <a href="#story">Story</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#beyond">Beyond code</a>
+      <a href="#journey">Journey</a>
+      <a href="#offclock">Off the clock</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn small" href="#contact">Get in touch</a>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode">🌙</button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section id="start" class="hero">
+      <p class="eyebrow">Hello, I'm</p>
+      <h1>Daksh Khut</h1>
+      <p class="rotator">I <span id="rotate">build sensor-based systems.</span><span class="cursor">|</span></p>
+      <p class="lead">
+        Third-year engineering student at Thakur College of Engineering and Technology, Mumbai.
+        I live where hardware meets software: Arduino and ESP32 on one side, Java and React on the other.
+        I'm happiest when a circuit on my desk ends up helping a real person.
+      </p>
+      <div class="cta">
+        <a class="btn" href="#story">Read my story</a>
+        <a class="btn ghost" href="#projects">See what I've built</a>
+      </div>
+      <p class="skipahead">Or skip ahead: <a href="#beyond">Beyond the code</a> · <a href="#contact">Say hello</a></p>
+    </section>
+
+    <!-- STORY -->
+    <section id="story" class="section reveal">
+      <h2>It started with wires and a blinking LED.</h2>
+      <div class="two-col">
+        <div>
+          <p>Like most good things in engineering, it began with curiosity: how does a tiny board read the world and react to it? One sensor, one buzzer and a lot of trial and error later, I was hooked.</p>
+          <p>I scored 97% in SSC, then chose Computer Science in HSC. In college I found my favourite part of engineering: the exact point where a physical sensor meets a screen. I learned Arduino Programming through IIT Bombay, built a flame-based fire alert system, and then a bigger question took over: <em>what if a hand gesture could speak?</em></p>
+          <p>That question became my assistive communication project, and it changed how I think about building things. I now start with the person, then pick the sensors.</p>
+          <blockquote>Good technology doesn't show off. It quietly removes a barrier.</blockquote>
+        </div>
+        <div class="photos">
+          <img src="img/daksh-1.jpg" alt="Daksh Khut standing on a green hillside trail" />
+          <img src="img/daksh-2.jpg" alt="Daksh Khut, second photo" />
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section reveal">
+      <h2>Things I've built.</h2>
+      <div class="cards">
+        <article class="card">
+          <span class="tag">IoT · Assistive Tech</span>
+          <h3>Two-Way Assistive Communication System</h3>
+          <p>A camera-based system that watches a person's hands, recognises their gestures and turns them into letters, words and sentences, then speaks them aloud. It's built for people with speech difficulties who can't rely on a keyboard or touch screen.</p>
+          <p>Assistive devices are often expensive, so I designed this one to run on just a laptop and a webcam. We started with an empathy map and a user survey, and only then wrote code.</p>
+          <p class="stack">Webcam · Hand tracking · Text-to-speech · Indian Sign Language phrases</p>
+          <a href="https://github.com/daksh100906" target="_blank" rel="noopener">See my GitHub ↗</a>
+        </article>
+        <article class="card">
+          <span class="tag">IoT · MQTT · Node-RED</span>
+          <h3>Solar Plant Monitor</h3>
+          <p>An IoT capstone built as a team. Sensor readings from a solar plant travel over MQTT messaging into a Node-RED flow that turns them into a live monitoring dashboard.</p>
+          <p class="stack">MQTT · Node-RED · Sensors · Dashboard</p>
+          <a href="https://github.com/daksh100906" target="_blank" rel="noopener">See my GitHub ↗</a>
+        </article>
+        <article class="card">
+          <span class="tag">Arduino · Safety</span>
+          <h3>Fire Detection System</h3>
+          <p>An Arduino Uno reads flame sensors and sets off a buzzer the moment it sees fire. It's deliberately simple, because a safety device has to be reliable above all else.</p>
+          <p class="stack">Arduino Uno · Flame sensor · Buzzer</p>
+          <a href="https://github.com/daksh100906" target="_blank" rel="noopener">See my GitHub ↗</a>
+        </article>
+        <article class="card">
+          <span class="tag">Java · Full-stack</span>
+          <h3>Library Management System</h3>
+          <p>A Java Spring Boot application backed by a MySQL database that keeps track of book information and availability, so a library always knows what's on the shelf.</p>
+          <p class="stack">Java · Spring Boot · MySQL</p>
+          <a href="https://github.com/daksh100906" target="_blank" rel="noopener">See my GitHub ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section reveal">
+      <h2>What's in my toolbox.</h2>
+      <div class="skills">
+        <div><h3>Hardware & IoT</h3><ul class="chips"><li>Arduino UNO</li><li>ESP32</li><li>STM32</li><li>Sensor Integration</li><li>Microcontroller Programming</li></ul></div>
+        <div><h3>Languages</h3><ul class="chips"><li>C</li><li>C++</li><li>Java</li><li>JavaScript</li><li>SQL</li></ul></div>
+        <div><h3>Web & Backend</h3><ul class="chips"><li>Spring Boot</li><li>React.js</li><li>HTML</li><li>CSS</li><li>MySQL</li><li>Apache Tomcat</li></ul></div>
+        <div><h3>Fundamentals</h3><ul class="chips"><li>DSA</li><li>OOP</li><li>DBMS</li><li>Computer Networks</li><li>MATLAB</li></ul></div>
+      </div>
+    </section>
+
+    <!-- BEYOND THE CODE -->
+    <section id="beyond" class="section reveal">
+      <h2>Beyond the code.</h2>
+      <p class="intro">Building things is half of it. The other half is the people around them.</p>
+      <div class="cards">
+        <article class="card">
+          <span class="tag">IEI 2025</span>
+          <h3>Working Committee</h3>
+          <p>I helped run a college event from planning to the final day: coordinating teams, handling the small last-minute problems, and keeping everything running smoothly.</p>
+        </article>
+        <article class="card">
+          <span class="tag">EWT 2025</span>
+          <h3>Teaching & Editorial Working Head</h3>
+          <p>I taught and supported students who have fewer resources, including students in remote schools, because good learning shouldn't depend on where you live.</p>
+          <p>As Editorial Working Head, I managed the event's documentation and reports and made sure everything was finished on time.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section id="journey" class="section reveal">
+      <h2>The road so far.</h2>
+      <ol class="timeline">
+        <li><span class="year">2028</span><h3>B.Tech, Thakur College of Engineering and Technology</h3><p>8.46 GPA. Focus on IoT and software development.</p></li>
+        <li><span class="year">2024</span><h3>HSC (Computer Science), Alpha Junior College of Science and Commerce</h3><p>69%.</p></li>
+        <li><span class="year">2022</span><h3>SSC, Thakur Public School</h3><p>97%.</p></li>
+      </ol>
+      <h3 class="sub">Certifications & hackathons</h3>
+      <ul class="chips big">
+        <li>Arduino Programming · IIT Bombay</li>
+        <li>MATLAB Certificate</li>
+        <li>Prasunethon 2.0 Hackathon</li>
+        <li>Aether HackConquest</li>
+      </ul>
+    </section>
+
+    <!-- OFF THE CLOCK -->
+    <section id="offclock" class="section reveal">
+      <h2>Off the clock.</h2>
+      <div class="cards">
+        <article class="card"><h3>🏏 Cricket</h3><p>My favourite way to reset after a long day of debugging.</p></article>
+        <article class="card"><h3>🎮 Gaming</h3><p>Fun, and a good lesson in what makes a system feel great to use.</p></article>
+        <article class="card"><h3>🧳 Travelling</h3><p>New places, new food and new stories to bring back.</p></article>
+      </div>
+      <p class="langs">I speak English, Hindi, Gujarati and Marwari.</p>
+    </section>
+
+    <!-- WHERE TO NEXT -->
+    <section id="audience" class="section reveal">
+      <h2>Where to next?</h2>
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-tab="t1" role="tab">See my work</button>
+        <button class="tab" data-tab="t2" role="tab">Get to know me</button>
+        <button class="tab" data-tab="t3" role="tab">Say hello</button>
+      </div>
+      <div class="panel active" id="t1">
+        <h3>Circuits, code and a few gestures.</h3>
+        <p>My projects are one scroll up, and the code lives on GitHub.</p>
+        <a class="btn" href="#projects">Jump to projects</a>
+        <a class="btn ghost" href="https://github.com/daksh100906" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+      <div class="panel" id="t2">
+        <h3>The person behind the projects.</h3>
+        <p>My story, the volunteering I'm proud of, and what I do when the laptop is closed.</p>
+        <a class="btn" href="#story">Read my story</a>
+        <a class="btn ghost" href="#offclock">Off the clock</a>
+      </div>
+      <div class="panel" id="t3">
+        <h3>Always happy to chat.</h3>
+        <p>Ask me about gesture recognition, Arduino, or cricket. I'll try to answer all three.</p>
+        <a class="btn" href="#contact">Contact me</a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section reveal">
+      <h2>Or just say hello.</h2>
+      <ul class="contact">
+        <li><a href="mailto:dakshkhut@gmail.com"><strong>Email</strong><span>The fastest way to reach me →</span></a></li>
+        <li><a href="https://www.linkedin.com/in/daksh-khut-691390454/" target="_blank" rel="noopener"><strong>LinkedIn</strong><span>Updates and connections ↗</span></a></li>
+        <li><a href="https://github.com/daksh100906" target="_blank" rel="noopener"><strong>GitHub</strong><span>The code I'm allowed to share ↗</span></a></li>
+        <li><a href="https://www.instagram.com/dakshkhut10" target="_blank" rel="noopener"><strong>Instagram</strong><span>@dakshkhut10 ↗</span></a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Daksh Khut · Mumbai, India · <a href="#start">Back to the start ↑</a></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
